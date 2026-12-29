@@ -1,0 +1,34 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js
+/.next/
+/out/
+
+# Production
+/build
+
+# Misc
+.DS_Store
+*.pem
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env
+.env*.local
+.env
+
+# Local dev fallback store
+/data/local-store.json
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Raw camera originals (optimized versions are in public/images/dokumentasi)
+/fotoyayasan/
